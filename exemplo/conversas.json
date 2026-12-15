@@ -1,0 +1,170 @@
+{
+  "conversas": [
+    {
+      "id": "c01",
+      "mensagens": [
+        {
+          "de": "cliente",
+          "texto": "Qual o horário de funcionamento?"
+        },
+        {
+          "de": "atendente",
+          "texto": "Funcionamos de segunda a sábado, das 8h às 18h."
+        }
+      ]
+    },
+    {
+      "id": "c02",
+      "mensagens": [
+        {
+          "de": "cliente",
+          "texto": "Que horas vocês abrem e fecham? Qual o horário?"
+        },
+        {
+          "de": "atendente",
+          "texto": "Funcionamos de segunda a sábado, das 8h às 18h."
+        }
+      ]
+    },
+    {
+      "id": "c03",
+      "mensagens": [
+        {
+          "de": "cliente",
+          "texto": "horario de funcionamento no sabado?"
+        },
+        {
+          "de": "atendente",
+          "texto": "Funcionamos de segunda a sábado, das 8h às 18h."
+        }
+      ]
+    },
+    {
+      "id": "c04",
+      "mensagens": [
+        {
+          "de": "cliente",
+          "texto": "Qual o prazo de entrega do pedido?"
+        },
+        {
+          "de": "atendente",
+          "texto": "Entregamos em 1–2 dias úteis na cidade e 3–7 no resto do país."
+        }
+      ]
+    },
+    {
+      "id": "c05",
+      "mensagens": [
+        {
+          "de": "cliente",
+          "texto": "Qual o prazo da entrega para minha cidade?"
+        },
+        {
+          "de": "atendente",
+          "texto": "Entregamos em 1–2 dias úteis na cidade e 3–7 no resto do país."
+        }
+      ]
+    },
+    {
+      "id": "c06",
+      "mensagens": [
+        {
+          "de": "cliente",
+          "texto": "Vocês entregam em quantos dias? Qual o prazo de entrega?"
+        },
+        {
+          "de": "atendente",
+          "texto": "Entregamos em 1–2 dias úteis na cidade e 3–7 no resto do país."
+        }
+      ]
+    },
+    {
+      "id": "c07",
+      "mensagens": [
+        {
+          "de": "cliente",
+          "texto": "Como faço para trocar um produto?"
+        },
+        {
+          "de": "atendente",
+          "texto": "Você tem 30 dias para trocar com a nota e a embalagem."
+        }
+      ]
+    },
+    {
+      "id": "c08",
+      "mensagens": [
+        {
+          "de": "cliente",
+          "texto": "Posso trocar o produto que comprei?"
+        },
+        {
+          "de": "atendente",
+          "texto": "Você tem 30 dias para trocar com a nota e a embalagem."
+        }
+      ]
+    },
+    {
+      "id": "c09",
+      "mensagens": [
+        {
+          "de": "cliente",
+          "texto": "Vocês aceitam pix?"
+        },
+        {
+          "de": "atendente",
+          "texto": "Aceitamos Pix com aprovação na hora."
+        }
+      ]
+    },
+    {
+      "id": "c10",
+      "mensagens": [
+        {
+          "de": "cliente",
+          "texto": "Aceitam pagamento por pix?"
+        },
+        {
+          "de": "atendente",
+          "texto": "Aceitamos Pix com aprovação na hora."
+        }
+      ]
+    },
+    {
+      "id": "c11",
+      "mensagens": [
+        {
+          "de": "cliente",
+          "texto": "Vocês fazem entrega para outro estado?"
+        }
+      ]
+    },
+    {
+      "id": "c12",
+      "mensagens": [
+        {
+          "de": "cliente",
+          "texto": "Entregam para outro estado?"
+        }
+      ]
+    },
+    {
+      "id": "c13",
+      "mensagens": [
+        {
+          "de": "cliente",
+          "texto": "Tem estacionamento no local?"
+        }
+      ]
+    },
+    {
+      "id": "c14",
+      "mensagens": [
+        {
+          "de": "cliente",
+          "texto": "Meu e-mail é marina@exemplo.com, vocês mandam a nota por e-mail?"
+        }
+      ]
+    }
+  ]
+}
