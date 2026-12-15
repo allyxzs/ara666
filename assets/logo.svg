@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="240" height="240" viewBox="0 0 240 240" role="img">
+  <rect x="8" y="8" width="224" height="224" rx="8" fill="#6f4525"/>
+  <rect x="26" y="26" width="188" height="188" fill="#c19a63"/>
+  <path d="M70 70 L170 96 M70 150 L168 128" stroke="#a31621" stroke-width="3"/>
+  <g transform="rotate(-3 76 78)">
+    <rect x="38" y="44" width="76" height="66" fill="#fbf4e2" stroke="#d8c49a"/>
+    <circle cx="76" cy="54" r="8" fill="#b03a3a" stroke="#6e2222" stroke-width="2"/>
+    <text x="76" y="88" text-anchor="middle" font-family="Georgia, serif" font-size="26" fill="#3d2c17">?</text>
+    <path d="M50 98h52M50 104h38" stroke="#cbbf9c" stroke-width="3"/>
+  </g>
+  <g transform="rotate(2 168 104)">
+    <rect x="130" y="70" width="76" height="66" fill="#fbf4e2" stroke="#d8c49a"/>
+    <circle cx="168" cy="80" r="8" fill="#2e7d6b" stroke="#1d5245" stroke-width="2"/>
+    <text x="168" y="114" text-anchor="middle" font-family="Georgia, serif" font-size="26" fill="#3d2c17">?</text>
+    <path d="M142 124h52M142 130h38" stroke="#cbbf9c" stroke-width="3"/>
+  </g>
+  <g transform="rotate(-2 76 162)">
+    <rect x="38" y="128" width="76" height="66" fill="#f6e3d8" stroke="#d8a98a"/>
+    <circle cx="76" cy="138" r="8" fill="#c9932b" stroke="#8a6d2c" stroke-width="2"/>
+    <text x="76" y="172" text-anchor="middle" font-family="Georgia, serif" font-size="26" fill="#9c4a3c">!</text>
+    <path d="M50 182h52M50 188h38" stroke="#d8a98a" stroke-width="3"/>
+  </g>
+  <g transform="rotate(3 168 168)">
+    <rect x="130" y="134" width="76" height="66" fill="#fbf4e2" stroke="#d8c49a"/>
+    <circle cx="168" cy="144" r="8" fill="#3a6ea5" stroke="#274d73" stroke-width="2"/>
+    <text x="168" y="178" text-anchor="middle" font-family="Georgia, serif" font-size="26" fill="#3d2c17">?</text>
+    <path d="M142 188h52M142 194h38" stroke="#cbbf9c" stroke-width="3"/>
+  </g>
+</svg>
